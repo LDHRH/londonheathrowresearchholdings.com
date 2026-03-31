@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.londonheathrowresearchholdings.musicbeerdate",
+    "sha256_cert_fingerprints": ["FD:3A:85:39:8F:0E:4D:9F:5B:47:07:55:BE:72:38:C0:35:7D:4D:1F:4E:76:DB:5E:54:37:C3:BA:15:A9:7F:A5"]
+  }
+}]
